@@ -32,24 +32,24 @@ Make sure you are in your python environment (e.g., venv) and go into the nuxeo_
 cd nuxeo_spreadsheet
 pip install -r requirements.txt
 ```
-## 3. If using Google Sheets for export or ingest; Else go to step 4
+## 4. If using Google Sheets for export or ingest; Else go to step 4
 Follow the instructions in the link below.
 [Google-Sheets-Set-Up](https://github.com/dnoneill/nuxeo_spreadsheet/wiki/Google-Sheets-Set-Up)
 
-## 4. Obtain an API token
+## 5. Obtain an API token
 The process will involve using the Nuxeo API to import metadata in tab-delimited spreadsheet format. Access through the Nuxeo API is supported through basic and token authentication, as described at [UCLDC Documentation](https://registry.cdlib.org/documentation/docs/technical/nuxeo-api/#token-authentication).
 
 For token authentication, you can [use a bash script to get a token](https://gist.github.com/tingletech/011059ca25d72104633d#file-get_token-sh), e.g. `https://nuxeo.cdlib.org/nuxeo/authentication/token?applicationName=API+ACCESS&deviceId=###.##.###.##&deviceDescription=&permission=rw` (indicate your public IP in the deviceId parameter).
 
 
-## 5. Set up `~/.pynuxrc` with API token
+## 6. Set up `~/.pynuxrc` with API token
 Go back to the home directory `cd C:\Users\yourname\`
 Create a configuration file named `.pynuxrc` (no filename extension), with the API token; use a text editor, etc. to create the configuration file. You can use the ["Auth Token" example file](https://gist.github.com/tingletech/011059ca25d72104633d#file-cdl_nuxeo_config-md) as a template. The only thing you'll need to add is the API token, replacing the value `xxx` with the token.
 
 Save the `.pynuxrc` configuration file to the home directory on your workstation (e.g. in Windows, at C:\Users\yourname\).
 
 
-## 6. Test connection to Nuxeo
+## 7. Test connection to Nuxeo
 In your python environment (e.g., venv), run this command to confirm the connection:
 ```
 (venv)$ nxls /
