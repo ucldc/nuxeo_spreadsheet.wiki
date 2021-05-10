@@ -1,5 +1,5 @@
 # Prerequisites for `nuxeo_spreadsheet`
- * a `python` environment (python version 2.7).  Anaconda or `virtualenv` recommended.
+ * a `python` environment (python version 3).  Anaconda or `virtualenv` recommended.
  * set up `pynux`, CDL's wrapper for the Nuxeo API, inside your python environment
  * install `unicodecsv` inside you python environment
  * obtain an API token for Nuxeo and put it in your pynux config file
